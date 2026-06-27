@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu Utama Hill Climb</title>
+    <style>
+        /* CSS untuk Hiasan Menarik */
+        body {
+            margin: 0;
+            padding: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: 'Segoe UI', sans-serif;
+            background: linear-gradient(135deg, #00c6ff, #0072ff); /* Gradasi Langit */
+            overflow: hidden;
+        }
+
+        #menu-container {
+            text-align: center;
+            background: rgba(255, 255, 255, 0.1);
+            padding: 40px;
+            border-radius: 25px;
+            backdrop-filter: blur(10px); /* Efek kaca buram */
+            border: 2px solid rgba(255, 255, 255, 0.2);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+            width: 80%;
+            max-width: 400px;
+        }
+
+        h1 {
+            color: white;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            margin-bottom: 30px;
+            text-shadow: 0 4px 10px rgba(0,0,0,0.2);
+        }
+
+        .btn-menu {
+            display: block;
+            width: 100%;
+            padding: 15px;
+            margin: 15px 0;
+            font-size: 18px;
+            font-weight: bold;
+            color: white;
+            background: linear-gradient(to right, #ff416c, #ff4b2b);
+            border: none;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: transform 0.2s, box-shadow 0.2s;
+            box-shadow: 0 5px 15px rgba(255, 75, 43, 0.4);
+        }
+
+        .btn-menu:hover {
+            transform: scale(1.05);
+            box-shadow: 0 8px 20px rgba(255, 75, 43, 0.6);
+        }
+
+        /* Hiasan Dekorasi */
+        .decor-circle {
+            position: absolute;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            z-index: -1;
+        }
+    </style>
+</head>
+<body>
+
+    <div id="menu-container">
+        <h1>HILL CLIMB</h1>
+        <button class="btn-menu" onclick="alert('Memulai Game...')">MULAI PETUALANGAN</button>
+        <button class="btn-menu" style="background: linear-gradient(to right, #56ab2f, #a8e063);">PILIH MOBIL</button>
+        <button class="btn-menu" style="background: linear-gradient(to right, #4facfe, #00f2fe);">PENGATURAN</button>
+    </div>
+
+    <script>
+        // Sedikit hiasan latar belakang bergerak
+        for(let i=0; i<5; i++) {
+            let circle = document.createElement('div');
+            circle.className = 'decor-circle';
+            let size = Math.random() * 200 + 50;
+            circle.style.width = size + 'px';
+            circle.style.height = size + 'px';
+            circle.style.top = Math.random() * 100 + '%';
+            circle.style.left = Math.random() * 100 + '%';
+            document.body.appendChild(circle);
+        }
+    </script>
+</body>
+</html>
